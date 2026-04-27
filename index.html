@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Discover events, blogs, and creators across Adobe's creative ecosystem with Adobesphere.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Adobesphere">
+  <meta property="og:title" content="Adobesphere — Creative Experience Platform">
+  <meta property="og:description" content="Discover events, blogs, and creators across Adobe's creative ecosystem with Adobesphere.">
+  <meta property="og:url" content="https://adobesphere.netlify.app/">
+  <meta property="og:image" content="https://adobesphere.netlify.app/assets/images/events/event-card-fallback.jpg">
+  <meta property="og:image:alt" content="Adobesphere featured event preview image">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Adobesphere — Creative Experience Platform">
+  <meta name="twitter:description" content="Discover events, blogs, and creators across Adobe's creative ecosystem with Adobesphere.">
+  <meta name="twitter:image" content="https://adobesphere.netlify.app/assets/images/events/event-card-fallback.jpg">
+  <title>Adobesphere — Creative Experience Platform</title>
+  <link rel="icon" type="image/png" href="assets/images/branding/adobe-ecosystem-wordmark.png">
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/navbar.css">
+  <link rel="stylesheet" href="css/footer.css">
+  <link rel="stylesheet" href="css/home.css">
+</head>
+<body>
+  <div id="navbar-root"></div>
+
+  <main>
+    <section id="hero">
+      <video class="hero__video" autoplay muted loop playsinline>
+        <source src="assets/videos/home-hero-background.mp4" type="video/mp4">
+      </video>
+      <div class="hero__gradient" aria-hidden="true"></div>
+      <div class="hero__overlay" aria-hidden="true"></div>
+      <div class="hero__content container reveal">
+        <h1>Where Adobe's Creative Universe Comes Alive</h1>
+        <p>Discover signature events, insightful articles, and standout creators shaping the future of digital creativity.</p>
+        <div class="hero__actions">
+          <a class="btn btn-primary" href="/pages/explore.html">Explore All</a>
+          <a class="btn btn-secondary" id="join-community-btn" href="/pages/signup.html">Join the Community</a>
+        </div>
+      </div>
+      <a class="hero__scroll-indicator" href="#featured-events" aria-label="Scroll to featured events">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M6 9L12 15L18 9" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path>
+        </svg>
+      </a>
+    </section>
+
+    <section id="featured-events" class="section reveal">
+      <div class="container">
+        <h2 class="section-heading">Featured Events & Campaigns</h2>
+          <section id="category-filter" class="section reveal">
+            <div class="container">
+              <div class="category-marquee" role="region" aria-label="Category quick filter">
+                <div class="category-marquee__track">
+                  <div class="category-pills" role="tablist">
+                    <button type="button" class="category-pill active" data-category="All">All</button>
+                    <button type="button" class="category-pill" data-category="AI & Technology">AI & Technology</button>
+                    <button type="button" class="category-pill" data-category="Creative Tools">Creative Tools</button>
+                    <button type="button" class="category-pill" data-category="Industry Trends">Industry Trends</button>
+                    <button type="button" class="category-pill" data-category="Community & Events">Community & Events</button>
+                    <button type="button" class="category-pill" data-category="Workshops">Workshops</button>
+                    <button type="button" class="category-pill" data-category="Webinars">Webinars</button>
+                    <button type="button" class="category-pill" data-category="Conferences">Conferences</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+        <div class="events-grid grid-3" id="featured-events-grid"></div>
+        <div class="section-link-wrap">
+          <a class="section-link" href="/pages/explore.html?tab=events">View All Events →</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="featured-blogs" class="section reveal">
+      <div class="container">
+        <h2 class="section-heading">From the Adobe Blog</h2>
+        <div class="blogs-grid grid-3" id="featured-blogs-grid"></div>
+        <div class="section-link-wrap">
+          <a class="section-link" href="/pages/explore.html?tab=blogs">Explore All Articles →</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="featured-creators" class="section reveal">
+      <div class="container">
+        <h2 class="section-heading">Meet the Creators</h2>
+        <div class="creators-grid grid-4" id="featured-creators-grid"></div>
+        <div class="section-link-wrap">
+          <a class="section-link" href="/pages/explore.html?tab=creators">See All Creators →</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="footer-root"></div>
+
+  <div id="toast-container"></div>
+
+  <script src="js/utils.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/router.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/navbar.js"></script>
+  <script src="js/partials.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>
